@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Penza</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="icon" type="images/png" href="../images/icon.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Penza</h1>
+
+        <button id="icon">
+            <img src="../images/notification.png" alt="notification icon">
+        </button>
+
+        <button id="messg-icon">
+            <img src="../images/messenger.png" alt="message icon">
+        </button>
+
+        <div id="map">
+            <img src="../images/mapp.jpeg" alt="Map">
+            <p id="map-txt">Your Balance is:</p>
+        </div>
+
+
+        <h2 id="balance">$0.00</h2>
+        <p id="msg"></p>
+        <input type="number" id="amount" name="Amount" placeholder="Enter Amount" required>
+
+        <div id="button-container">
+
+            <div class="small-btn">
+                <button id="add" type="button">
+                    <img src="../images/plus.png" alt="Plus Button">
+                </button>
+                <p>Add Money</p>
+            </div>
+
+            <div class="small-btn">
+                <button class="error" type="button">
+                    <img src="../images/send.png" alt="Send Button">
+                </button>
+                <p>Send</p>
+            </div>
+
+
+            <div class="small-btn">
+                <button class="error" type="button">
+                    <img src="../images/exchange.png" alt="Exchange Button">
+                </button>
+                <p>Convert</p>
+            </div>
+
+            <div class="small-btn">
+                <button class="error" type="button">
+                    <img src="../images/more-information.png" alt="More Button">
+                </button>
+                <p>More</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="button-container">
+        <button id="clear-btn" onclick="clearHistory()">Clear Transactions</button>
+    </div>
+
+    <div>
+        <h2 class="small-txt">Recent Transactions</h2>
+        <div id="transaction-list"></div>
+    </div>
+
+
+
+</body>
+
+</html>
